@@ -6,29 +6,30 @@
     "date": "2026-12-17",
     "published_at": "2026-12-17T12:00:44+01:00",
     "category": "MERCATO",
-    "score": 44,
+    "score": 87,
     "reasons": [
+      "Fiche statistique",
       "Mercato",
       "Sujet populaire",
       "Photo disponible"
     ],
-    "report": false,
-    "image": null,
-    "report_image": null,
-    "report_source": null,
+    "report": true,
+    "image": "assets/a404e9f34387b1-ds9-524a0f6d86.jpg",
+    "report_image": "assets/a404e9f34387b1-ds9-524a0f6d86.jpg",
+    "report_source": "https://morning-foot.com/wp-content/uploads/2026/12/fiche-florian-tardieu-2026-12-16-724x1024.png",
     "photo": "assets/a404e9f34387b1-photo.jpg",
     "cover_image": "assets/a404e9f34387b1-photo.jpg",
     "intro": "Critiqué à Montpellier, Florian Tardieu affiche un rendement athlétique en recul. Morning Foot analyse les performances de l'ancien milieu de l'ASSE.",
-    "caption": "MHSC : Florian Tardieu sous le feu des critiques après son départ de l’ASSE\n\nCritiqué à Montpellier, Florian Tardieu affiche un rendement athlétique en recul. Morning Foot analyse les performances de l'ancien milieu de l'ASSE.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
+    "caption": "MHSC : Florian Tardieu sous le feu des critiques après son départ de l’ASSE\n\nCritiqué à Montpellier, Florian Tardieu affiche un rendement athlétique en recul. Morning Foot analyse les performances de l'ancien milieu de l'ASSE.\n\n📊 Décryptage et statistiques avec les données DataScout.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
     "question": "Que pensez-vous de cette actualité mercato ?",
     "status": "brouillon",
     "build_version": 9,
-    "selected": false,
-    "selection_rank": null,
-    "editorial_score": 74,
+    "selected": true,
+    "selection_rank": 3,
+    "editorial_score": 117,
     "age_days": 0,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f18abe303d73b1",
@@ -58,8 +59,8 @@
     "selection_rank": null,
     "editorial_score": 74,
     "age_days": 0,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "651e1771cc3c80",
@@ -86,11 +87,11 @@
     "status": "brouillon",
     "build_version": 9,
     "selected": true,
-    "selection_rank": 3,
+    "selection_rank": 4,
     "editorial_score": 103,
     "age_days": 0,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "785bdbcc5a474c",
@@ -122,8 +123,8 @@
     "selection_rank": 2,
     "editorial_score": 129,
     "age_days": 0,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "39226dd0098427",
@@ -149,11 +150,11 @@
     "status": "brouillon",
     "build_version": 9,
     "selected": true,
-    "selection_rank": 4,
+    "selection_rank": 5,
     "editorial_score": 88,
     "age_days": 0,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "85b7f24d0123aa",
@@ -185,8 +186,8 @@
     "selection_rank": 1,
     "editorial_score": 130,
     "age_days": 0,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "d4e54318bdcd64",
@@ -215,8 +216,8 @@
     "selection_rank": null,
     "editorial_score": 40,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "b8d502323967b7",
@@ -244,8 +245,8 @@
     "selection_rank": null,
     "editorial_score": 35,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f13507b3ad0334",
@@ -275,8 +276,8 @@
     "selection_rank": null,
     "editorial_score": 70,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "04c42cc6c548ac",
@@ -304,8 +305,8 @@
     "selection_rank": null,
     "editorial_score": 25,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "bd95b0f8ef2e0f",
@@ -334,8 +335,8 @@
     "selection_rank": null,
     "editorial_score": 48,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "06c53456128676",
@@ -364,8 +365,8 @@
     "selection_rank": null,
     "editorial_score": 50,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "e0eb7b9cf52de7",
@@ -395,8 +396,8 @@
     "selection_rank": null,
     "editorial_score": 61,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "85286529c2eed9",
@@ -426,8 +427,8 @@
     "selection_rank": null,
     "editorial_score": 62,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "4d436df6ec3fe5",
@@ -456,8 +457,8 @@
     "selection_rank": null,
     "editorial_score": 49,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "e4de6bb97a1de4",
@@ -486,11 +487,11 @@
     "status": "brouillon",
     "build_version": 9,
     "selected": true,
-    "selection_rank": 5,
+    "selection_rank": 6,
     "editorial_score": 119,
     "age_days": 1,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "5d2e305a6315b0",
@@ -519,8 +520,8 @@
     "selection_rank": null,
     "editorial_score": 40,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f5a9498ba20ef9",
@@ -549,8 +550,8 @@
     "selection_rank": null,
     "editorial_score": 39,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "16bac72874f146",
@@ -580,8 +581,8 @@
     "selection_rank": null,
     "editorial_score": 60,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "1cdb43e9f04ec5",
@@ -609,8 +610,8 @@
     "selection_rank": null,
     "editorial_score": 25,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "9cbd917a2c1171",
@@ -638,8 +639,8 @@
     "selection_rank": null,
     "editorial_score": 25,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "cbf883e8069f41",
@@ -667,8 +668,8 @@
     "selection_rank": null,
     "editorial_score": 25,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "9db7817c74cb05",
@@ -695,11 +696,11 @@
     "status": "brouillon",
     "build_version": 9,
     "selected": true,
-    "selection_rank": 6,
+    "selection_rank": 7,
     "editorial_score": 83,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "383257f8e86f45",
@@ -727,8 +728,8 @@
     "selection_rank": null,
     "editorial_score": 25,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f5192324e2c831",
@@ -754,12 +755,12 @@
     "question": "Quel est votre avis ?",
     "status": "brouillon",
     "build_version": 9,
-    "selected": true,
-    "selection_rank": 7,
+    "selected": false,
+    "selection_rank": null,
     "editorial_score": 83,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "5e577cb4ff856e",
@@ -788,8 +789,8 @@
     "selection_rank": null,
     "editorial_score": 30,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "9ae77afa4483e7",
@@ -819,8 +820,8 @@
     "selection_rank": null,
     "editorial_score": 60,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "0ae2debb3c6435",
@@ -849,8 +850,8 @@
     "selection_rank": null,
     "editorial_score": 39,
     "age_days": 2,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "978d2c7133a39b",
@@ -879,8 +880,8 @@
     "selection_rank": null,
     "editorial_score": 35,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "8ecf29a9545cdd",
@@ -910,8 +911,8 @@
     "selection_rank": null,
     "editorial_score": 54,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "0da68ca5ed0b44",
@@ -941,8 +942,8 @@
     "selection_rank": null,
     "editorial_score": 55,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "643803024ae9d5",
@@ -970,8 +971,8 @@
     "selection_rank": null,
     "editorial_score": 20,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "8cc01efb85b8e5",
@@ -999,8 +1000,8 @@
     "selection_rank": null,
     "editorial_score": 19,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "004e1a0f03c198",
@@ -1031,8 +1032,8 @@
     "selection_rank": null,
     "editorial_score": 98,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "87110a5ffd33a2",
@@ -1063,8 +1064,8 @@
     "selection_rank": null,
     "editorial_score": 92,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "2ee8e8de53df14",
@@ -1094,8 +1095,8 @@
     "selection_rank": null,
     "editorial_score": 49,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "592c449804bc45",
@@ -1123,8 +1124,8 @@
     "selection_rank": null,
     "editorial_score": 20,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "3f2f2337063de2",
@@ -1153,8 +1154,8 @@
     "selection_rank": null,
     "editorial_score": 34,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "70e1173863d533",
@@ -1182,8 +1183,8 @@
     "selection_rank": null,
     "editorial_score": 19,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "58dccf0b78d8ed",
@@ -1211,8 +1212,8 @@
     "selection_rank": null,
     "editorial_score": 20,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "5c352daa694215",
@@ -1241,8 +1242,8 @@
     "selection_rank": null,
     "editorial_score": 35,
     "age_days": 3,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "618bd922d5056b",
@@ -1271,8 +1272,8 @@
     "selection_rank": null,
     "editorial_score": 30,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "bf78518ed302a6",
@@ -1301,8 +1302,8 @@
     "selection_rank": null,
     "editorial_score": 30,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "fe401ac795037f",
@@ -1332,8 +1333,8 @@
     "selection_rank": null,
     "editorial_score": 44,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "2d26ffce4aa2fd",
@@ -1362,8 +1363,8 @@
     "selection_rank": null,
     "editorial_score": 25,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "b786a75936890c",
@@ -1393,8 +1394,8 @@
     "selection_rank": null,
     "editorial_score": 37,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "969b38df3970b1",
@@ -1423,8 +1424,8 @@
     "selection_rank": null,
     "editorial_score": 30,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "7128f74b0aa093",
@@ -1454,8 +1455,8 @@
     "selection_rank": null,
     "editorial_score": 42,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "6503788301a997",
@@ -1484,8 +1485,8 @@
     "selection_rank": null,
     "editorial_score": 24,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "6839ea4855d8dd",
@@ -1515,8 +1516,8 @@
     "selection_rank": null,
     "editorial_score": 39,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "976b22783514ca",
@@ -1547,8 +1548,8 @@
     "selection_rank": null,
     "editorial_score": 51,
     "age_days": 4,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "7d01bcf9addf28",
@@ -1576,8 +1577,8 @@
     "selection_rank": null,
     "editorial_score": 5,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "e86c14b169ea80",
@@ -1605,8 +1606,8 @@
     "selection_rank": null,
     "editorial_score": 5,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "414f778c741e43",
@@ -1635,8 +1636,8 @@
     "selection_rank": null,
     "editorial_score": 20,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f9b22a23d29c3b",
@@ -1666,8 +1667,8 @@
     "selection_rank": null,
     "editorial_score": 31,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f4268cf76caab5",
@@ -1697,8 +1698,8 @@
     "selection_rank": null,
     "editorial_score": 34,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "7553d3d6d0ffe8",
@@ -1727,8 +1728,8 @@
     "selection_rank": null,
     "editorial_score": 19,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "235596a86162a9",
@@ -1757,8 +1758,8 @@
     "selection_rank": null,
     "editorial_score": 20,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "328fc9005115ca",
@@ -1787,8 +1788,8 @@
     "selection_rank": null,
     "editorial_score": 25,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "e3e98155cb41ab",
@@ -1817,8 +1818,8 @@
     "selection_rank": null,
     "editorial_score": 19,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "43c0a0e5ec1005",
@@ -1847,8 +1848,8 @@
     "selection_rank": null,
     "editorial_score": 20,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "51eb8770d29ed4",
@@ -1876,8 +1877,8 @@
     "selection_rank": null,
     "editorial_score": 5,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "2865a6d555a80f",
@@ -1907,8 +1908,8 @@
     "selection_rank": null,
     "editorial_score": 40,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "aa6ea6604c7a4b",
@@ -1936,8 +1937,8 @@
     "selection_rank": null,
     "editorial_score": 4,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "e8cc1c30201279",
@@ -1967,8 +1968,8 @@
     "selection_rank": null,
     "editorial_score": 34,
     "age_days": 5,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "1a95ddcd9f7f78",
@@ -1997,8 +1998,8 @@
     "selection_rank": null,
     "editorial_score": 5,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "451c708c48c27f",
@@ -2027,8 +2028,8 @@
     "selection_rank": null,
     "editorial_score": 15,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f54e97b18ba4c3",
@@ -2058,8 +2059,8 @@
     "selection_rank": null,
     "editorial_score": 29,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f8c6f264e34ee6",
@@ -2088,8 +2089,8 @@
     "selection_rank": null,
     "editorial_score": 14,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "5c45be4fd43356",
@@ -2118,8 +2119,8 @@
     "selection_rank": null,
     "editorial_score": 15,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "c224fe99577f4d",
@@ -2149,8 +2150,8 @@
     "selection_rank": null,
     "editorial_score": 35,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "4cc02e8e42e1b5",
@@ -2178,8 +2179,8 @@
     "selection_rank": null,
     "editorial_score": 0,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "a2979ffd233cdf",
@@ -2208,8 +2209,8 @@
     "selection_rank": null,
     "editorial_score": 15,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "536b64e54a4c0c",
@@ -2239,8 +2240,8 @@
     "selection_rank": null,
     "editorial_score": 55,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "e3b988578a238d",
@@ -2269,8 +2270,8 @@
     "selection_rank": null,
     "editorial_score": 12,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "3f9360af232a60",
@@ -2299,8 +2300,8 @@
     "selection_rank": null,
     "editorial_score": 20,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "fb005638fd294f",
@@ -2329,8 +2330,8 @@
     "selection_rank": null,
     "editorial_score": 15,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "4bce2287803ca1",
@@ -2359,8 +2360,8 @@
     "selection_rank": null,
     "editorial_score": 14,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "19cc918759cba6",
@@ -2391,8 +2392,8 @@
     "selection_rank": null,
     "editorial_score": 41,
     "age_days": 6,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "14341d0d8e9197",
@@ -2420,8 +2421,8 @@
     "selection_rank": null,
     "editorial_score": -5,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "b492de1434ef35",
@@ -2450,8 +2451,8 @@
     "selection_rank": null,
     "editorial_score": 15,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "fddd93fd444ff6",
@@ -2481,8 +2482,8 @@
     "selection_rank": null,
     "editorial_score": 22,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "aa0db1af479a7e",
@@ -2511,8 +2512,8 @@
     "selection_rank": null,
     "editorial_score": 9,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "1b90a3846fd603",
@@ -2541,8 +2542,8 @@
     "selection_rank": null,
     "editorial_score": 10,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "cf8ca7420e4fb9",
@@ -2572,8 +2573,8 @@
     "selection_rank": null,
     "editorial_score": 30,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "a6f5fd9cfe4deb",
@@ -2602,8 +2603,8 @@
     "selection_rank": null,
     "editorial_score": 10,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "410ac6ed38849a",
@@ -2631,8 +2632,8 @@
     "selection_rank": null,
     "editorial_score": -5,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "2b547454147901",
@@ -2660,8 +2661,8 @@
     "selection_rank": null,
     "editorial_score": -5,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "038ed402f3abc5",
@@ -2690,8 +2691,8 @@
     "selection_rank": null,
     "editorial_score": 10,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "24b4d84ef0b10b",
@@ -2720,8 +2721,8 @@
     "selection_rank": null,
     "editorial_score": 10,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "ef11c736bec22d",
@@ -2750,8 +2751,8 @@
     "selection_rank": null,
     "editorial_score": 9,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "3462869dc122ca",
@@ -2780,8 +2781,8 @@
     "selection_rank": null,
     "editorial_score": 10,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "6c7c24020626c2",
@@ -2811,8 +2812,8 @@
     "selection_rank": null,
     "editorial_score": 24,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "190d2de51d7331",
@@ -2841,8 +2842,8 @@
     "selection_rank": null,
     "editorial_score": 10,
     "age_days": 7,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "cb1af813cc0b85",
@@ -2871,8 +2872,8 @@
     "selection_rank": null,
     "editorial_score": 5,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "dd1fdcc171b5b3",
@@ -2901,8 +2902,8 @@
     "selection_rank": null,
     "editorial_score": 4,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "71ddae3bc21c75",
@@ -2932,8 +2933,8 @@
     "selection_rank": null,
     "editorial_score": 19,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "2e102319687a38",
@@ -2962,8 +2963,8 @@
     "selection_rank": null,
     "editorial_score": 5,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "8c97490cfbd50e",
@@ -2991,8 +2992,8 @@
     "selection_rank": null,
     "editorial_score": -10,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f80dd34a3ced51",
@@ -3020,8 +3021,8 @@
     "selection_rank": null,
     "editorial_score": -10,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "9824071d8dde30",
@@ -3050,8 +3051,8 @@
     "selection_rank": null,
     "editorial_score": 4,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "8af54a808588b4",
@@ -3082,8 +3083,8 @@
     "selection_rank": null,
     "editorial_score": 31,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "a175e9ba3bc883",
@@ -3112,8 +3113,8 @@
     "selection_rank": null,
     "editorial_score": 4,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "fbc62e3a328aa2",
@@ -3142,8 +3143,8 @@
     "selection_rank": null,
     "editorial_score": 5,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "5e2c3902a67f80",
@@ -3173,8 +3174,8 @@
     "selection_rank": null,
     "editorial_score": 19,
     "age_days": 8,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "6f97cda53ffa3f",
@@ -3203,8 +3204,8 @@
     "selection_rank": null,
     "editorial_score": 0,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "5233be9edf0180",
@@ -3234,8 +3235,8 @@
     "selection_rank": null,
     "editorial_score": 12,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "84530168d23656",
@@ -3263,8 +3264,8 @@
     "selection_rank": null,
     "editorial_score": -15,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "bb464e84e51b11",
@@ -3292,8 +3293,8 @@
     "selection_rank": null,
     "editorial_score": -15,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "f7896b82167373",
@@ -3322,8 +3323,8 @@
     "selection_rank": null,
     "editorial_score": 0,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "912755877a9c7f",
@@ -3352,8 +3353,8 @@
     "selection_rank": null,
     "editorial_score": 0,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "310d610583bfed",
@@ -3381,8 +3382,8 @@
     "selection_rank": null,
     "editorial_score": -15,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "00369a1cc4dbdb",
@@ -3412,8 +3413,8 @@
     "selection_rank": null,
     "editorial_score": 14,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "600effb8d92dfd",
@@ -3441,8 +3442,8 @@
     "selection_rank": null,
     "editorial_score": -25,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "07c7490c3cb3f8",
@@ -3471,8 +3472,8 @@
     "selection_rank": null,
     "editorial_score": 5,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "9c2eb4606eec56",
@@ -3502,8 +3503,8 @@
     "selection_rank": null,
     "editorial_score": 12,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "a825a70707bb08",
@@ -3531,8 +3532,8 @@
     "selection_rank": null,
     "editorial_score": -15,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "a9eaa80fc069f4",
@@ -3560,8 +3561,8 @@
     "selection_rank": null,
     "editorial_score": -15,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "b7e8f2f57f2eba",
@@ -3590,8 +3591,8 @@
     "selection_rank": null,
     "editorial_score": 0,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   },
   {
     "id": "5d84e97c39a1d5",
@@ -3619,7 +3620,7 @@
     "selection_rank": null,
     "editorial_score": -15,
     "age_days": 9,
-    "last_sync": "2026-12-17T12:29:39+01:00",
-    "last_sync_label": "17/12/2026 à 12:29"
+    "last_sync": "2026-12-17T13:09:32+01:00",
+    "last_sync_label": "17/12/2026 à 13:09"
   }
 ]
