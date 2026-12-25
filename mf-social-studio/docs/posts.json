@@ -1,21 +1,273 @@
 [
   {
+    "id": "f127deb189490f",
+    "title": "FC Nantes : six canaris exilés en Turquie, six flops",
+    "url": "https://morning-foot.com/ligue-2/fc-nantes-six-canaris-exiles-en-turquie-six-flops/",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T18:00:17+01:00",
+    "category": "STATS",
+    "score": 93,
+    "reasons": [
+      "Fiche statistique",
+      "Statistiques",
+      "Sujet populaire",
+      "Photo disponible"
+    ],
+    "report": true,
+    "image": "assets/f127deb189490f-ds9-fb924679e6.jpg",
+    "report_image": "assets/f127deb189490f-ds9-fb924679e6.jpg",
+    "report_source": "https://morning-foot.com/wp-content/uploads/2026/12/fiche-a-lafont-2026-12-23-770x1024.png",
+    "photo": "assets/f127deb189490f-photo.jpg",
+    "cover_image": "assets/f127deb189490f-photo.jpg",
+    "intro": "Six anciens joueurs du FC Nantes évoluent en Turquie. Lafont, Awaziem, Mohamed, Mendy, Sylla et Elia : découvrez leur bilan à mi-saison.",
+    "caption": "FC Nantes : six canaris exilés en Turquie, six flops\n\nSix anciens joueurs du FC Nantes évoluent en Turquie. Lafont, Awaziem, Mohamed, Mendy, Sylla et Elia : découvrez leur bilan à mi-saison.\n\n📊 Décryptage et statistiques avec les données DataScout.\n\n💬 Que vous inspirent ces chiffres ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
+    "question": "Que vous inspirent ces chiffres ?",
+    "status": "brouillon",
+    "build_version": 9,
+    "selected": true,
+    "selection_rank": 1,
+    "editorial_score": 123,
+    "age_days": 0,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
+  },
+  {
+    "id": "638cd4e6187141",
+    "title": "ASSE Mercato : Ali Diadié, la piste à 15 M€",
+    "url": "https://morning-foot.com/ligue-2/asse-mercato-mohamed-ali-diadie-om-torreense/",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T16:59:44+01:00",
+    "category": "STATS",
+    "score": 50,
+    "reasons": [
+      "Statistiques",
+      "Sujet populaire",
+      "Photo disponible"
+    ],
+    "report": false,
+    "image": null,
+    "report_image": null,
+    "report_source": null,
+    "photo": "assets/638cd4e6187141-photo.jpg",
+    "cover_image": "assets/638cd4e6187141-photo.jpg",
+    "intro": "L'ASSE et l'OM surveillent Mohamed Ali Diadié. Décryptage du profil de l'ancien Stéphanois, protégé par une clause de 15 M€.",
+    "caption": "ASSE Mercato : Ali Diadié, la piste à 15 M€\n\nL'ASSE et l'OM surveillent Mohamed Ali Diadié. Décryptage du profil de l'ancien Stéphanois, protégé par une clause de 15 M€.\n\n💬 Que vous inspirent ces chiffres ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
+    "question": "Que vous inspirent ces chiffres ?",
+    "status": "brouillon",
+    "build_version": 9,
+    "selected": false,
+    "selection_rank": null,
+    "editorial_score": 80,
+    "age_days": 0,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
+  },
+  {
+    "id": "1872b0ed655cc4",
+    "title": "RC Lens Mercato : Les Sang et Or s’apprètent à toucher le pactole",
+    "url": "https://morning-foot.com/ligue-1/lens/rc-lens-mercato-ganiou-45-millions-ac-milan/",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T16:00:01+01:00",
+    "category": "MERCATO",
+    "score": 44,
+    "reasons": [
+      "Mercato",
+      "Sujet populaire",
+      "Photo disponible"
+    ],
+    "report": false,
+    "image": null,
+    "report_image": null,
+    "report_source": null,
+    "photo": "assets/1872b0ed655cc4-photo.jpg",
+    "cover_image": "assets/1872b0ed655cc4-photo.jpg",
+    "intro": "Courtisé par l’AC Milan, Ismaëlo Ganiou pourrait rapporter 45 M€ au RC Lens. Notre analyse décrypte le potentiel du jeune défenseur.",
+    "caption": "RC Lens Mercato : Les Sang et Or s’apprètent à toucher le pactole\n\nCourtisé par l’AC Milan, Ismaëlo Ganiou pourrait rapporter 45 M€ au RC Lens. Notre analyse décrypte le potentiel du jeune défenseur.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
+    "question": "Que pensez-vous de cette actualité mercato ?",
+    "status": "brouillon",
+    "build_version": 9,
+    "selected": false,
+    "selection_rank": null,
+    "editorial_score": 74,
+    "age_days": 0,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
+  },
+  {
+    "id": "e411f23aa4838e",
+    "title": "ASSE : Un fiasco se confirme autour de Djylian N’Guessan (Stade Brestois)",
+    "url": "https://morning-foot.com/ligue-1/brest/asse-nguessan-bilan-2026-brest-liverpool/",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T13:30:35+01:00",
+    "category": "MERCATO",
+    "score": 44,
+    "reasons": [
+      "Mercato",
+      "Sujet populaire",
+      "Photo disponible"
+    ],
+    "report": false,
+    "image": null,
+    "report_image": null,
+    "report_source": null,
+    "photo": "assets/e411f23aa4838e-photo.jpg",
+    "cover_image": "assets/e411f23aa4838e-photo.jpg",
+    "intro": "Prêté par l'ASSE à Brest avant de rejoindre Liverpool, Djylian N’Guessan a disputé seulement 154 minutes en équipe première en club en 2026.",
+    "caption": "ASSE : Un fiasco se confirme autour de Djylian N’Guessan (Stade Brestois)\n\nPrêté par l'ASSE à Brest avant de rejoindre Liverpool, Djylian N’Guessan a disputé seulement 154 minutes en équipe première en club en 2026.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
+    "question": "Que pensez-vous de cette actualité mercato ?",
+    "status": "brouillon",
+    "build_version": 9,
+    "selected": false,
+    "selection_rank": null,
+    "editorial_score": 74,
+    "age_days": 0,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
+  },
+  {
+    "id": "f327bce9fb5941",
+    "title": "Mercato : OM, Rennes, LOSC, Strasbourg… qui pour relancer Martin Terrier ?",
+    "url": "https://morning-foot.com/ligue-1/mercato-martin-terrier-retour-ligue-1-rennes-losc-strasbourg/",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T12:00:40+01:00",
+    "category": "MERCATO",
+    "score": 41,
+    "reasons": [
+      "Mercato",
+      "Angle de discussion",
+      "Photo disponible"
+    ],
+    "report": false,
+    "image": null,
+    "report_image": null,
+    "report_source": null,
+    "photo": "assets/f327bce9fb5941-photo.jpg",
+    "cover_image": "assets/f327bce9fb5941-photo.jpg",
+    "intro": "Martin Terrier revient de blessure à Leverkusen. Morning Foot analyse les clubs de Ligue 1 qui pourraient relancer l’ancien Rennais.",
+    "caption": "Mercato : OM, Rennes, LOSC, Strasbourg… qui pour relancer Martin Terrier ?\n\nMartin Terrier revient de blessure à Leverkusen. Morning Foot analyse les clubs de Ligue 1 qui pourraient relancer l’ancien Rennais.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
+    "question": "Que pensez-vous de cette actualité mercato ?",
+    "status": "brouillon",
+    "build_version": 9,
+    "selected": false,
+    "selection_rank": null,
+    "editorial_score": 71,
+    "age_days": 0,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
+  },
+  {
+    "id": "9ce9db8c287beb",
+    "title": "RC Lens : les chiffres donnent raison à Zidane et font mal à Robin Risser",
+    "url": "https://morning-foot.com/equipe-de-france/rc-lens-robin-risser-guillaume-restes-equipe-france-zidane/",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T10:00:49+01:00",
+    "category": "STATS",
+    "score": 50,
+    "reasons": [
+      "Statistiques",
+      "Sujet populaire",
+      "Photo disponible"
+    ],
+    "report": false,
+    "image": null,
+    "report_image": null,
+    "report_source": null,
+    "photo": "assets/9ce9db8c287beb-photo.jpg",
+    "cover_image": "assets/9ce9db8c287beb-photo.jpg",
+    "intro": "Guillaume Restes a pris l'avantage sur Robin Risser (RC Lens) chez les Bleus. Les statistiques permettent de justifier le choix de Zidane",
+    "caption": "RC Lens : les chiffres donnent raison à Zidane et font mal à Robin Risser\n\nGuillaume Restes a pris l'avantage sur Robin Risser (RC Lens) chez les Bleus. Les statistiques permettent de justifier le choix de Zidane\n\n💬 Que vous inspirent ces chiffres ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
+    "question": "Que vous inspirent ces chiffres ?",
+    "status": "brouillon",
+    "build_version": 9,
+    "selected": false,
+    "selection_rank": null,
+    "editorial_score": 80,
+    "age_days": 0,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
+  },
+  {
+    "id": "6821f8f3867e51",
+    "title": "Rennes, LOSC, Monaco : une superbe opportunité à saisir cet hiver",
+    "url": "https://morning-foot.com/ligue-1/mercato-alvyn-sanches-rennes-losc-monaco/",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T08:00:25+01:00",
+    "category": "MERCATO",
+    "score": 87,
+    "reasons": [
+      "Fiche statistique",
+      "Mercato",
+      "Sujet populaire",
+      "Photo disponible"
+    ],
+    "report": true,
+    "image": "assets/6821f8f3867e51-ds9-e39120a3bd.jpg",
+    "report_image": "assets/6821f8f3867e51-ds9-e39120a3bd.jpg",
+    "report_source": "https://morning-foot.com/wp-content/uploads/2026/12/fiche-a-sanches-2026-12-21-770x1024.png",
+    "photo": "assets/6821f8f3867e51-photo.jpg",
+    "cover_image": "assets/6821f8f3867e51-photo.jpg",
+    "intro": "Brillant en Suisse, Alvyn Sanches pourrait faire le bonheur du LOSC, du Stade Rennais ou de Monaco. Une opportunité mercato à 10 M€.",
+    "caption": "Rennes, LOSC, Monaco : une superbe opportunité à saisir cet hiver\n\nBrillant en Suisse, Alvyn Sanches pourrait faire le bonheur du LOSC, du Stade Rennais ou de Monaco. Une opportunité mercato à 10 M€.\n\n📊 Décryptage et statistiques avec les données DataScout.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
+    "question": "Que pensez-vous de cette actualité mercato ?",
+    "status": "brouillon",
+    "build_version": 9,
+    "selected": true,
+    "selection_rank": 2,
+    "editorial_score": 117,
+    "age_days": 0,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
+  },
+  {
+    "id": "266a5f9a7db4cf",
+    "title": "ASSE Mercato : Le successeur d’Augustine Boakye est identifié",
+    "url": "https://morning-foot.com/ligue-2/asse-mercato-axel-kouame-successeur-boakye/",
+    "date": "2026-12-25",
+    "published_at": "2026-12-25T06:00:10+01:00",
+    "category": "MERCATO",
+    "score": 86,
+    "reasons": [
+      "Fiche statistique",
+      "Mercato",
+      "Sujet populaire",
+      "Photo disponible"
+    ],
+    "report": true,
+    "image": "assets/266a5f9a7db4cf-ds9-46b7fd3b51.jpg",
+    "report_image": "assets/266a5f9a7db4cf-ds9-46b7fd3b51.jpg",
+    "report_source": "https://morning-foot.com/wp-content/uploads/2026/12/datascout-comparaison-a-kouame-vs-augustine-boakye-portrait-819x1024.png",
+    "photo": "assets/266a5f9a7db4cf-photo.jpg",
+    "cover_image": "assets/266a5f9a7db4cf-photo.jpg",
+    "intro": "L'ASSE doit anticiper l'avenir d'Augustine Boakye. Notre analyse Data'Scout identifie un profil offensif prometteur en Suède.",
+    "caption": "ASSE Mercato : Le successeur d’Augustine Boakye est identifié\n\nL'ASSE doit anticiper l'avenir d'Augustine Boakye. Notre analyse Data'Scout identifie un profil offensif prometteur en Suède.\n\n📊 Décryptage et statistiques avec les données DataScout.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
+    "question": "Que pensez-vous de cette actualité mercato ?",
+    "status": "brouillon",
+    "build_version": 9,
+    "selected": true,
+    "selection_rank": 3,
+    "editorial_score": 116,
+    "age_days": 0,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
+  },
+  {
     "id": "b0ddd2a045ffee",
     "title": "Stade Rennais Mercato : le pari audacieux de Walid Regragui",
     "url": "https://morning-foot.com/ligue-1/rennes/stade-rennais-mercato-kaio-cesar-regragui/",
     "date": "2026-12-24",
     "published_at": "2026-12-24T21:36:21+01:00",
     "category": "MERCATO",
-    "score": 24,
+    "score": 29,
     "reasons": [
-      "Mercato"
+      "Mercato",
+      "Photo disponible"
     ],
     "report": false,
     "image": null,
     "report_image": null,
     "report_source": null,
-    "photo": null,
-    "cover_image": null,
+    "photo": "assets/b0ddd2a045ffee-photo.jpg",
+    "cover_image": "assets/b0ddd2a045ffee-photo.jpg",
     "intro": "Le Stade Rennais accélère sur Kaio César. Morning Foot décrypte le potentiel du Brésilien et sa compatibilité avec le club breton.",
     "caption": "Stade Rennais Mercato : le pari audacieux de Walid Regragui\n\nLe Stade Rennais accélère sur Kaio César. Morning Foot décrypte le potentiel du Brésilien et sa compatibilité avec le club breton.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
     "question": "Que pensez-vous de cette actualité mercato ?",
@@ -23,10 +275,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 54,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 49,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "6aba200b12b356",
@@ -54,11 +306,11 @@
     "status": "brouillon",
     "build_version": 9,
     "selected": true,
-    "selection_rank": 2,
-    "editorial_score": 114,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "selection_rank": 5,
+    "editorial_score": 104,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "f6ce5ed8b4a79e",
@@ -85,10 +337,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 59,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 49,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "074225ec5a0e7f",
@@ -116,10 +368,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 61,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 51,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "06e7b93d7916ed",
@@ -146,10 +398,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 59,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 49,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "f04e7fe3b914d7",
@@ -176,10 +428,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 59,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 49,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "403ba365ac69e5",
@@ -207,10 +459,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 80,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 70,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "079c3e906eaef4",
@@ -238,10 +490,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 74,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 64,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "86323d71d1a1dc",
@@ -269,11 +521,11 @@
     "status": "brouillon",
     "build_version": 9,
     "selected": true,
-    "selection_rank": 3,
-    "editorial_score": 114,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "selection_rank": 6,
+    "editorial_score": 104,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "85a727825e8ce4",
@@ -300,11 +552,11 @@
     "status": "brouillon",
     "build_version": 9,
     "selected": true,
-    "selection_rank": 4,
-    "editorial_score": 108,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "selection_rank": 7,
+    "editorial_score": 98,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "614bb0a25a0578",
@@ -333,11 +585,11 @@
     "status": "brouillon",
     "build_version": 9,
     "selected": true,
-    "selection_rank": 1,
-    "editorial_score": 129,
-    "age_days": 0,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "selection_rank": 4,
+    "editorial_score": 119,
+    "age_days": 1,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "9d7ec00d05869b",
@@ -365,10 +617,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 67,
-    "age_days": 1,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 57,
+    "age_days": 2,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "2e4d3bbda80ce9",
@@ -395,10 +647,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 49,
-    "age_days": 1,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 39,
+    "age_days": 2,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "6fc844578b25ac",
@@ -426,10 +678,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 64,
-    "age_days": 1,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 54,
+    "age_days": 2,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "fc4e5ef932511e",
@@ -457,10 +709,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 70,
-    "age_days": 1,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 60,
+    "age_days": 2,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "ddf3157ed2ac5c",
@@ -487,10 +739,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 49,
-    "age_days": 1,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 39,
+    "age_days": 2,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "4215e7bfb63dbb",
@@ -517,10 +769,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 49,
-    "age_days": 1,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 39,
+    "age_days": 2,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "8b31d4c65909a9",
@@ -547,12 +799,12 @@
     "question": "Que pensez-vous de cette actualité mercato ?",
     "status": "brouillon",
     "build_version": 9,
-    "selected": true,
-    "selection_rank": 5,
-    "editorial_score": 107,
-    "age_days": 1,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "selected": false,
+    "selection_rank": null,
+    "editorial_score": 97,
+    "age_days": 2,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "ed9ca4cd92e013",
@@ -580,10 +832,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 64,
-    "age_days": 1,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 54,
+    "age_days": 2,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "64bef726f6e462",
@@ -611,10 +863,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 82,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 77,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "c2571d5bb8b252",
@@ -641,10 +893,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 38,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 33,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "be183b0d083f1e",
@@ -672,10 +924,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 81,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 76,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "30d82f10838222",
@@ -703,10 +955,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 81,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 76,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "24a941dbfce931",
@@ -733,10 +985,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 39,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 34,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "969c6501a070e1",
@@ -764,10 +1016,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 82,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 77,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "92bc770e2b755b",
@@ -794,12 +1046,12 @@
     "question": "Que pensez-vous de cette actualité mercato ?",
     "status": "brouillon",
     "build_version": 9,
-    "selected": true,
-    "selection_rank": 7,
-    "editorial_score": 97,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "selected": false,
+    "selection_rank": null,
+    "editorial_score": 92,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "40ee1fe2f0da82",
@@ -826,12 +1078,12 @@
     "question": "Que vous inspirent ces chiffres ?",
     "status": "brouillon",
     "build_version": 9,
-    "selected": true,
-    "selection_rank": 6,
-    "editorial_score": 103,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "selected": false,
+    "selection_rank": null,
+    "editorial_score": 98,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "0b4e46efbb0583",
@@ -859,10 +1111,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 82,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 77,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "9efa19cf506adf",
@@ -891,10 +1143,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 97,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 92,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "2848047ad6b10a",
@@ -922,10 +1174,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 54,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 49,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "ae402552307324",
@@ -952,10 +1204,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 40,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 35,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "fcc917ec7c953f",
@@ -983,10 +1235,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 54,
-    "age_days": 2,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 49,
+    "age_days": 3,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "961f26014fc9c4",
@@ -1012,10 +1264,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 20,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 10,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "220df9e3c1dce8",
@@ -1042,10 +1294,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 35,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 25,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "bdf1f537170735",
@@ -1071,10 +1323,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 20,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 10,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "66647bf32095f1",
@@ -1101,10 +1353,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 40,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 30,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "1bca0d4c1b63e6",
@@ -1131,10 +1383,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 34,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 24,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "c0c5586dc64b55",
@@ -1161,10 +1413,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 32,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 22,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "8e16ee5d1e3f4d",
@@ -1192,10 +1444,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 78,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 68,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "e5b76136ff605c",
@@ -1223,10 +1475,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 77,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 67,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "4c9d61af1cde0d",
@@ -1253,10 +1505,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 35,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 25,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "a33ff47d0a39e4",
@@ -1285,10 +1537,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 98,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 88,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "2d45911feecf3f",
@@ -1315,10 +1567,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 34,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 24,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "4b96731d74c5b2",
@@ -1346,10 +1598,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 49,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 39,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "6b5e425d0a95d7",
@@ -1376,10 +1628,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 35,
-    "age_days": 3,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 25,
+    "age_days": 4,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "1a57c831462b1b",
@@ -1406,10 +1658,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 25,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 20,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "bafef58b61d3f8",
@@ -1436,10 +1688,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 25,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 20,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "eab1c0e01d13a5",
@@ -1466,10 +1718,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 25,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 20,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "19b483751d946b",
@@ -1496,10 +1748,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 30,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 25,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "a4b8678ae99a47",
@@ -1527,10 +1779,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 36,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 31,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "67e3b89649bebc",
@@ -1557,10 +1809,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 24,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 19,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "40324fcf7c8793",
@@ -1589,10 +1841,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 85,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 80,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "89a21084d11c2f",
@@ -1619,10 +1871,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 25,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 20,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "aba1aa7eebf1f6",
@@ -1649,10 +1901,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 24,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 19,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "1bfa490578d52c",
@@ -1680,10 +1932,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 39,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 34,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "02501d735053e5",
@@ -1710,10 +1962,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 24,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 19,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "717391ac25c9ef",
@@ -1739,10 +1991,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 10,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 5,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "b944dcd7caf8ec",
@@ -1770,10 +2022,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 68,
-    "age_days": 4,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 63,
+    "age_days": 5,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "cebbc09533ec2f",
@@ -1800,10 +2052,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 20,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 15,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "3aa344236042ca",
@@ -1830,10 +2082,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 20,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 15,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "7cd7c08dd5ddb3",
@@ -1860,10 +2112,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 25,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 20,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "29f857c540f266",
@@ -1890,10 +2142,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 20,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 15,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "9c327c29476a7f",
@@ -1920,10 +2172,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 20,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 15,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "857c38a829ba9a",
@@ -1951,10 +2203,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 40,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 35,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "f820bf676cb51c",
@@ -1981,10 +2233,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 19,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 14,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "f36895cae47a93",
@@ -2013,10 +2265,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 83,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 78,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "953ea20c2617dd",
@@ -2043,10 +2295,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 19,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 14,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "f65d95487bdedf",
@@ -2074,10 +2326,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 40,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 35,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "3331751be3a73d",
@@ -2103,10 +2355,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 5,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 0,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "28cbce60711c9a",
@@ -2133,10 +2385,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 19,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 14,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "b177f33810fdf1",
@@ -2164,10 +2416,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 68,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 63,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "531e97b50cd683",
@@ -2194,10 +2446,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 18,
-    "age_days": 5,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 13,
+    "age_days": 6,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "c71241f7836c0e",
@@ -2224,10 +2476,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 11,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 6,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "55e2b61d07d011",
@@ -2254,10 +2506,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 15,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 10,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "3467827629481d",
@@ -2285,10 +2537,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 35,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 30,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "5ab52b927776b7",
@@ -2314,10 +2566,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 0,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": -5,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "974ecb0b0c9c75",
@@ -2343,10 +2595,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 0,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": -5,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "dd4b62035347ba",
@@ -2373,10 +2625,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 20,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 15,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "b439cb544a6384",
@@ -2403,10 +2655,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 20,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 15,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "0d7667ca944c1d",
@@ -2433,10 +2685,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 15,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 10,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "0ee3fc37f76051",
@@ -2463,10 +2715,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 15,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 10,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "904e840141c0ea",
@@ -2492,10 +2744,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 0,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": -5,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "2b0b4ef2c1a94e",
@@ -2523,10 +2775,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 58,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 53,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "5d7948cdd67256",
@@ -2554,10 +2806,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 57,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 52,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "733440d6fc5c07",
@@ -2585,10 +2837,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 35,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 30,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "f91f7c08db86d9",
@@ -2615,10 +2867,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 15,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 10,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "dc22d91036f7b2",
@@ -2647,10 +2899,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 72,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 67,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "02747e352458cc",
@@ -2679,10 +2931,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 72,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 67,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "fd9a26e708fade",
@@ -2709,10 +2961,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 15,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 10,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "915c1aae606e1e",
@@ -2739,10 +2991,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 15,
-    "age_days": 6,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 10,
+    "age_days": 7,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "d353548fafa980",
@@ -2768,10 +3020,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": -8,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": -13,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "68ab681e356d1c",
@@ -2798,10 +3050,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 0,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": -5,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "33c477a69d4d45",
@@ -2830,10 +3082,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 73,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 68,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "da24d612a8f1f8",
@@ -2861,10 +3113,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 24,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 19,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "cb92e8055e67e5",
@@ -2892,10 +3144,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 50,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 45,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "39bf180acc9b89",
@@ -2922,10 +3174,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 9,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 4,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "5e34bb22c9c71d",
@@ -2952,10 +3204,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 38,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 33,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "a9a1c791d340fb",
@@ -2983,10 +3235,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 30,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 25,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "a404e9f34387b1",
@@ -3015,10 +3267,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 67,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 62,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "f18abe303d73b1",
@@ -3046,10 +3298,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 24,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 19,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "651e1771cc3c80",
@@ -3077,10 +3329,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 53,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 48,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "785bdbcc5a474c",
@@ -3110,10 +3362,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 79,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 74,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "39226dd0098427",
@@ -3140,10 +3392,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 38,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 33,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "85b7f24d0123aa",
@@ -3173,10 +3425,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 80,
-    "age_days": 7,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 75,
+    "age_days": 8,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "d4e54318bdcd64",
@@ -3203,10 +3455,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": -5,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": -10,
+    "age_days": 9,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "b8d502323967b7",
@@ -3232,10 +3484,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": -10,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": -15,
+    "age_days": 9,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "f13507b3ad0334",
@@ -3263,10 +3515,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 25,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 20,
+    "age_days": 9,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "04c42cc6c548ac",
@@ -3292,10 +3544,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": -20,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": -25,
+    "age_days": 9,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "bd95b0f8ef2e0f",
@@ -3322,10 +3574,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 3,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": -2,
+    "age_days": 9,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "06c53456128676",
@@ -3352,10 +3604,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 5,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 0,
+    "age_days": 9,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "e0eb7b9cf52de7",
@@ -3383,10 +3635,10 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 16,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "editorial_score": 11,
+    "age_days": 9,
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   },
   {
     "id": "85286529c2eed9",
@@ -3414,250 +3666,9 @@
     "build_version": 9,
     "selected": false,
     "selection_rank": null,
-    "editorial_score": 17,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
-  },
-  {
-    "id": "4d436df6ec3fe5",
-    "title": "Stade Rennais : Nouveau coup de pression sur Loïc Désiré avant le mercato",
-    "url": "https://morning-foot.com/ligue-1/rennes/stade-rennais-nouveau-coup-de-pression-sur-loic-desire-avant-le-mercato/",
-    "date": "2026-12-16",
-    "published_at": "2026-12-16T08:32:04+01:00",
-    "category": "MERCATO",
-    "score": 29,
-    "reasons": [
-      "Mercato",
-      "Photo disponible"
-    ],
-    "report": false,
-    "image": null,
-    "report_image": null,
-    "report_source": null,
-    "photo": "assets/4d436df6ec3fe5-photo.jpg",
-    "cover_image": "assets/4d436df6ec3fe5-photo.jpg",
-    "intro": "Renforcé par l'arrivée de Walid Regragui, Loïc Désiré joue gros au Stade Rennais. Morning Foot décrypte son bilan et ses limites.",
-    "caption": "Stade Rennais : Nouveau coup de pression sur Loïc Désiré avant le mercato\n\nRenforcé par l'arrivée de Walid Regragui, Loïc Désiré joue gros au Stade Rennais. Morning Foot décrypte son bilan et ses limites.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
-    "question": "Que pensez-vous de cette actualité mercato ?",
-    "status": "brouillon",
-    "build_version": 9,
-    "selected": false,
-    "selection_rank": null,
-    "editorial_score": 4,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
-  },
-  {
-    "id": "e4de6bb97a1de4",
-    "title": "ASSE Mercato : Le remplaçant de Duffus est tout trouvé, il explose en Ligue 2",
-    "url": "https://morning-foot.com/ligue-2/asse-mercato-jovany-ikanga-remplacant-joshua-duffus/",
-    "date": "2026-12-16",
-    "published_at": "2026-12-16T06:00:51+01:00",
-    "category": "MERCATO",
-    "score": 99,
-    "reasons": [
-      "Fiche statistique",
-      "Mercato",
-      "Sujet populaire",
-      "Angle de discussion",
-      "Photo disponible"
-    ],
-    "report": true,
-    "image": "assets/e4de6bb97a1de4-ds9-fb11e66d39.jpg",
-    "report_image": "assets/e4de6bb97a1de4-ds9-fb11e66d39.jpg",
-    "report_source": "https://morning-foot.com/wp-content/uploads/2026/12/fiche-j-ikanga-2026-12-16-724x1024.png",
-    "photo": "assets/e4de6bb97a1de4-photo.jpg",
-    "cover_image": "assets/e4de6bb97a1de4-photo.jpg",
-    "intro": "L'ASSE pourrait renforcer son attaque cet hiver. MF étudie le profil de Jovany Ikanga pour remplacer Joshua Duffus et concurrencer Ballo.",
-    "caption": "ASSE Mercato : Le remplaçant de Duffus est tout trouvé, il explose en Ligue 2\n\nL'ASSE pourrait renforcer son attaque cet hiver. MF étudie le profil de Jovany Ikanga pour remplacer Joshua Duffus et concurrencer Ballo.\n\n📊 Décryptage et statistiques avec les données DataScout.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
-    "question": "Que pensez-vous de cette actualité mercato ?",
-    "status": "brouillon",
-    "build_version": 9,
-    "selected": false,
-    "selection_rank": null,
-    "editorial_score": 74,
-    "age_days": 8,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
-  },
-  {
-    "id": "5d2e305a6315b0",
-    "title": "ASSE : un bilan historique malgré les frustrations",
-    "url": "https://morning-foot.com/ligue-2/asse-ligue-2-bilan-historique-montee-ligue-1/",
-    "date": "2026-12-15",
-    "published_at": "2026-12-15T21:00:07+01:00",
-    "category": "MATCH",
-    "score": 30,
-    "reasons": [
-      "Sujet populaire",
-      "Photo disponible"
-    ],
-    "report": false,
-    "image": null,
-    "report_image": null,
-    "report_source": null,
-    "photo": "assets/5d2e305a6315b0-photo.jpg",
-    "cover_image": "assets/5d2e305a6315b0-photo.jpg",
-    "intro": "Avec 33 points après 15 journées, l'ASSE signe un départ historique en Ligue 2. Les précédents sont encore plus encourageants que les projections de Morning Foot.",
-    "caption": "ASSE : un bilan historique malgré les frustrations\n\nAvec 33 points après 15 journées, l'ASSE signe un départ historique en Ligue 2. Les précédents sont encore plus encourageants que les projections de Morning Foot.\n\n💬 Quel est votre avis ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
-    "question": "Quel est votre avis ?",
-    "status": "brouillon",
-    "build_version": 9,
-    "selected": false,
-    "selection_rank": null,
-    "editorial_score": 0,
+    "editorial_score": 12,
     "age_days": 9,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
-  },
-  {
-    "id": "f5a9498ba20ef9",
-    "title": "AJ Auxerre Mercato : deux priorités se dessinent pour cet hiver",
-    "url": "https://morning-foot.com/ligue-1/auxerre/aj-auxerre-mercato-priorites-recrutement-hiver-2027/",
-    "date": "2026-12-15",
-    "published_at": "2026-12-15T19:30:42+01:00",
-    "category": "MERCATO",
-    "score": 29,
-    "reasons": [
-      "Mercato",
-      "Photo disponible"
-    ],
-    "report": false,
-    "image": null,
-    "report_image": null,
-    "report_source": null,
-    "photo": "assets/f5a9498ba20ef9-photo.jpg",
-    "cover_image": "assets/f5a9498ba20ef9-photo.jpg",
-    "intro": "L'AJ Auxerre pourrait renforcer deux secteurs lors du mercato hivernal. Morning Foot décrypte les besoins de Will Still avec TransferFit et Data'Scout.",
-    "caption": "AJ Auxerre Mercato : deux priorités se dessinent pour cet hiver\n\nL'AJ Auxerre pourrait renforcer deux secteurs lors du mercato hivernal. Morning Foot décrypte les besoins de Will Still avec TransferFit et Data'Scout.\n\n💬 Que pensez-vous de cette actualité mercato ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
-    "question": "Que pensez-vous de cette actualité mercato ?",
-    "status": "brouillon",
-    "build_version": 9,
-    "selected": false,
-    "selection_rank": null,
-    "editorial_score": -1,
-    "age_days": 9,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
-  },
-  {
-    "id": "16bac72874f146",
-    "title": "ASSE : malgré le fiasco à Pau, les chiffres font saliver",
-    "url": "https://morning-foot.com/ligue-2/asse-probabilites-montee-ligue-1-j15/",
-    "date": "2026-12-15",
-    "published_at": "2026-12-15T18:00:46+01:00",
-    "category": "STATS",
-    "score": 50,
-    "reasons": [
-      "Statistiques",
-      "Sujet populaire",
-      "Photo disponible"
-    ],
-    "report": false,
-    "image": null,
-    "report_image": null,
-    "report_source": null,
-    "photo": "assets/16bac72874f146-photo.jpg",
-    "cover_image": "assets/16bac72874f146-photo.jpg",
-    "intro": "ASSE : 79,8 % de chances de montée et 53,9 % de titre. Malgré le nul à Pau, l'écart avec Nancy grandit dans nos simulations.",
-    "caption": "ASSE : malgré le fiasco à Pau, les chiffres font saliver\n\nASSE : 79,8 % de chances de montée et 53,9 % de titre. Malgré le nul à Pau, l'écart avec Nancy grandit dans nos simulations.\n\n💬 Que vous inspirent ces chiffres ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
-    "question": "Que vous inspirent ces chiffres ?",
-    "status": "brouillon",
-    "build_version": 9,
-    "selected": false,
-    "selection_rank": null,
-    "editorial_score": 20,
-    "age_days": 9,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
-  },
-  {
-    "id": "1cdb43e9f04ec5",
-    "title": "Stade de Reims : le tour de force à Metz change toutes les probabilités pour la course à la montée",
-    "url": "https://morning-foot.com/ligue-2/stade-de-reims-fc-metz-probabilites-montee-ligue-2-j15/",
-    "date": "2026-12-15",
-    "published_at": "2026-12-15T17:00:01+01:00",
-    "category": "MATCH",
-    "score": 15,
-    "reasons": [
-      "Photo disponible"
-    ],
-    "report": false,
-    "image": null,
-    "report_image": null,
-    "report_source": null,
-    "photo": "assets/1cdb43e9f04ec5-photo.jpg",
-    "cover_image": "assets/1cdb43e9f04ec5-photo.jpg",
-    "intro": "Stade de Reims : 36,1 % de chances de montée après sa victoire à Metz. L'écart avec les Messins passe de 9,4 à 25 points dans MF Predict.",
-    "caption": "Stade de Reims : le tour de force à Metz change toutes les probabilités pour la course à la montée\n\nStade de Reims : 36,1 % de chances de montée après sa victoire à Metz. L'écart avec les Messins passe de 9,4 à 25 points dans MF Predict.\n\n💬 Quel est votre avis ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
-    "question": "Quel est votre avis ?",
-    "status": "brouillon",
-    "build_version": 9,
-    "selected": false,
-    "selection_rank": null,
-    "editorial_score": -15,
-    "age_days": 9,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
-  },
-  {
-    "id": "9cbd917a2c1171",
-    "title": "Stade Rennais : Walid Regragui a identifié le vrai problème",
-    "url": "https://morning-foot.com/ligue-1/rennes/stade-rennais-walid-regragui-declarations-analyse-data/",
-    "date": "2026-12-15",
-    "published_at": "2026-12-15T15:50:04+01:00",
-    "category": "MATCH",
-    "score": 15,
-    "reasons": [
-      "Photo disponible"
-    ],
-    "report": false,
-    "image": null,
-    "report_image": null,
-    "report_source": null,
-    "photo": "assets/9cbd917a2c1171-photo.jpg",
-    "cover_image": "assets/9cbd917a2c1171-photo.jpg",
-    "intro": "Walid Regragui a dévoilé ses ambitions au Stade Rennais. Morning Foot confronte les déclarations du nouvel entraîneur aux statistiques du SRFC",
-    "caption": "Stade Rennais : Walid Regragui a identifié le vrai problème\n\nWalid Regragui a dévoilé ses ambitions au Stade Rennais. Morning Foot confronte les déclarations du nouvel entraîneur aux statistiques du SRFC\n\n💬 Quel est votre avis ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
-    "question": "Quel est votre avis ?",
-    "status": "brouillon",
-    "build_version": 9,
-    "selected": false,
-    "selection_rank": null,
-    "editorial_score": -15,
-    "age_days": 9,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
-  },
-  {
-    "id": "cbf883e8069f41",
-    "title": "LOSC : la Ligue des Champions coûte cher à Davide Ancelotti",
-    "url": "https://morning-foot.com/ligue-1/lille/losc-lille-ancelotti-ligue-des-champions-ligue-1/",
-    "date": "2026-12-15",
-    "published_at": "2026-12-15T15:00:31+01:00",
-    "category": "MATCH",
-    "score": 15,
-    "reasons": [
-      "Photo disponible"
-    ],
-    "report": false,
-    "image": null,
-    "report_image": null,
-    "report_source": null,
-    "photo": "assets/cbf883e8069f41-photo.jpg",
-    "cover_image": "assets/cbf883e8069f41-photo.jpg",
-    "intro": "LOSC : 0 point en Ligue 1 après les victoires contre le Bayern et Stuttgart, et 19 points attendus pour 22 pris. Le vrai niveau de Lille.",
-    "caption": "LOSC : la Ligue des Champions coûte cher à Davide Ancelotti\n\nLOSC : 0 point en Ligue 1 après les victoires contre le Bayern et Stuttgart, et 19 points attendus pour 22 pris. Le vrai niveau de Lille.\n\n💬 Quel est votre avis ?\n\n🔗 Article complet sur morning-foot.com — lien en bio.",
-    "question": "Quel est votre avis ?",
-    "status": "brouillon",
-    "build_version": 9,
-    "selected": false,
-    "selection_rank": null,
-    "editorial_score": -15,
-    "age_days": 9,
-    "last_sync": "2026-12-24T23:07:20+01:00",
-    "last_sync_label": "24/12/2026 à 23:07"
+    "last_sync": "2026-12-25T18:08:40+01:00",
+    "last_sync_label": "25/12/2026 à 18:08"
   }
 ]
